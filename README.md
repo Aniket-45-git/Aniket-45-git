@@ -21,7 +21,7 @@ Pune, India · Open to full-stack, Java, and React developer roles
 <tr>
 <td align="center"><strong>12</strong>  
 <sub>Projects listed</sub></td>
-<td align="center"><strong>7</strong>  
+<td align="center"><strong>8</strong>  
 <sub>Completed credentials</sub></td>
 <td align="center"><strong>MCA</strong>  
 <sub>Postgraduate studies</sub></td>
@@ -228,6 +228,16 @@ Currently pursuing postgraduate studies in computer applications.
 <sub>Magic Bus India (Infosys)</sub>
 </td>
 <td width="50%" valign="top">
+<img src="https://img.shields.io/badge/AZURE_FUNDAMENTALS-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure Fundamentals" />  
+  
+
+<strong>Microsoft Certified: Azure Fundamentals (AZ-900)</strong>  
+
+<sub>Microsoft · Nov 2026 · ID: wEenC-48EN</sub>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <img src="https://img.shields.io/badge/IN_PROGRESS-287D68?style=for-the-badge" alt="Learning in progress" />  
   
 
